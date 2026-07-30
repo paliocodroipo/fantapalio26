@@ -1,4 +1,4 @@
-import { players } from '../data260719_2334.js';
+import { players } from '../data260730_2308.js';
 console.log("inizio registration.js");
 
 // Group players by their team
